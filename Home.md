@@ -11,6 +11,8 @@
 | Article | What it covers |
 |---|---|
 | [1. Getting Started Guide](1.-Getting-Started-Guide) | Installing Galileo, creating your Observatory and Pier, connecting equipment, and taking your first exposure. |
+| [2. Installing INDI](2.-Installing-INDI) | Installing an INDI server on macOS, Linux, and Raspberry Pi. |
+| [3. Installing an ASCOM Alpaca Bridge](3.-Installing-an-ASCOM-Alpaca-Bridge) | Bridging Windows ASCOM/COM drivers onto the network as Alpaca devices using ASCOM Remote. |
 
 New here? Start with the Getting Started Guide.
 
