@@ -8,6 +8,8 @@
 
 ## Articles
 
+### Setup
+
 | Article | What it covers |
 |---|---|
 | [1. Getting Started Guide](1.-Getting-Started-Guide) | Installing Galileo, creating your Observatory and Pier, connecting equipment, and taking your first exposure. |
@@ -15,6 +17,20 @@
 | [3. Installing an ASCOM Alpaca Bridge](3.-Installing-an-ASCOM-Alpaca-Bridge) | Bridging Windows ASCOM/COM drivers onto the network as Alpaca devices using ASCOM Remote. |
 
 New here? Start with the Getting Started Guide.
+
+### User Manual
+
+| Article | What it covers |
+|---|---|
+| [4. Star Atlas](4.-Star-Atlas) | Live planetarium view, finding and selecting objects, horizon overlay, mount reticle. |
+| [5. Planning](5.-Planning) | What's Up Tonight rankings, the deep-sky catalog, session authoring with blocks, and the multi-night schedule calendar. |
+| [6. Imaging](6.-Imaging) | Live capture and preview, capture settings, histogram, live stacking, the Flats Assistant, and saving to the Library. |
+| [7. Focus](7.-Focus) | Automated autofocus, the HFR V-curve, and manual focuser control. |
+| [8. Guiding](8.-Guiding) | Connecting to PHD2, guide graph, drift and calibration plots, dithering. |
+| [9. Plate Solving](9.-Plate-Solving) | Capture-and-solve, load-and-solve, sync and slew-to-target actions, ASTAP setup. |
+| [10. Library](10.-Library) | Image catalog, sessions, mappings, duplicate detection, object merging, and cloud backup. |
+| [11. Equipment](11.-Equipment) | Camera, mount, filter wheel, focuser, rotator, optics, switches, flat panel, weather, dome and safety monitor. |
+| [12. Science — Variable Stars](12.-Science-Variable-Stars) | AAVSO variable-star planning, aperture photometry, and submitting observations. |
 
 ## Elsewhere in the project
 
