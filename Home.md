@@ -32,6 +32,12 @@ New here? Start with the Getting Started Guide.
 | [11. Equipment](11.-Equipment) | Camera, mount, filter wheel, focuser, rotator, optics, switches, flat panel, weather, dome and safety monitor. |
 | [12. Science — Variable Stars](12.-Science-Variable-Stars) | AAVSO variable-star planning, aperture photometry, and submitting observations. |
 
+### Developer Guide
+
+| Article | What it covers |
+|---|---|
+| [13. Plugin Developers Guide](13.-Plugin-Developers-Guide) | Registering a device backend, sequencer instruction, or UI panel; the `PluginContext` service surface; VSTarget as a worked reference implementation. |
+
 ## Elsewhere in the project
 
 | Resource | What it is |
