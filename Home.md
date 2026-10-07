@@ -6,6 +6,8 @@
 
 > Galileo is **pre-alpha**. It runs today, but some screens are still placeholders. The [README](https://github.com/gordtulloch/Galileo#status) lists what is built.
 
+**Installing:** download the installer for your system (Windows `.exe`, macOS `.dmg`, Linux/Raspberry Pi `.AppImage`) from the [Releases page](https://github.com/gordtulloch/Galileo/releases). See the [Getting Started Guide](1.-Getting-Started-Guide#install-galileo) for details and the install-from-source alternative.
+
 ## Articles
 
 ### Setup
