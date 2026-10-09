@@ -35,7 +35,7 @@ New here? Start with the Getting Started Guide.
 | [10. Library](10.-Library) | Image catalog, sessions, mappings, duplicate detection, object merging, and cloud backup. |
 | [11. Equipment](11.-Equipment) | Camera, mount, filter wheel, focuser, rotator, optics, switches, flat panel, weather, dome and safety monitor. |
 | [12. Science — Variable Stars](12.-Science-Variable-Stars) | AAVSO variable-star planning, aperture photometry, and submitting observations. |
-| [14. Built-in Help](14.-Built-in-Help) | The **?** button, F1, point-and-click help and hover text — detailed help for every control, offline. |
+| [14. Built-in Help](14.-Built-in-Help) | The **?** button, F1, point-and-click help and hover text — detailed help for every control, offline, plus how to ask the community and report a problem. |
 | [15. Options](15.-Options) | The settings pages: horizon, planning, imaging, focus and solver defaults, Library, plugins. |
 
 ### Developer Guide
