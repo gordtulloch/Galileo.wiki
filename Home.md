@@ -25,7 +25,7 @@ New here? Start with the Getting Started Guide.
 | Article | What it covers |
 |---|---|
 | [4. Star Atlas](4.-Star-Atlas) | Live planetarium view, finding and selecting objects, horizon overlay, mount reticle. |
-| [5. Planning](5.-Planning) | What's Up Tonight rankings, the deep-sky catalog, session authoring with blocks, and the multi-night schedule calendar. |
+| [5. Planning](5.-Planning) | What's Up Tonight rankings, the deep-sky catalog, session authoring with blocks, the multi-night schedule calendar, and per-session quality history, plus the multi-Pier Dashboard. |
 | [6. Imaging](6.-Imaging) | Live capture and preview, capture settings, histogram, live stacking, the Flats Assistant, and saving to the Library. |
 | [7. Focus](7.-Focus) | Automated autofocus, the HFR V-curve, and manual focuser control. |
 | [8. Guiding](8.-Guiding) | Connecting to PHD2, guide graph, drift and calibration plots, dithering. |
@@ -48,6 +48,7 @@ New here? Start with the Getting Started Guide.
 | [Design documents](https://github.com/gordtulloch/Galileo/tree/main/docs) | Scope (PSD), requirements (SRS), architecture (SDD) and traceability (RTM). |
 | [Changelog](https://github.com/gordtulloch/Galileo/blob/main/CHANGELOG.md) | What has changed, newest first. |
 | [Contributing](https://github.com/gordtulloch/Galileo/blob/main/CONTRIBUTING.md) | Development setup, test conventions and the Contributor License Agreement. |
+| [Discord](https://discord.gg/cnTuRwejd) | Community support: ask questions and get help from other users. |
 | [Issues](https://github.com/gordtulloch/Galileo/issues) | Report a bug or request a feature. |
 
 ## License
