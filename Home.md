@@ -6,7 +6,7 @@
 
 > Galileo is **pre-alpha**. It runs today, but some screens are still placeholders. The [README](https://github.com/gordtulloch/Galileo#status) lists what is built.
 
-**Installing:** download the installer for your system (Windows `.exe`, macOS `.dmg`, Linux/Raspberry Pi `.AppImage`) from the [Releases page](https://github.com/gordtulloch/Galileo/releases). See the [Getting Started Guide](1.-Getting-Started-Guide#install-galileo) for details and the install-from-source alternative.
+**Installing:** download the installer for your system (Windows `.exe`, macOS `.dmg`, Linux/Raspberry Pi `.AppImage`) from the [Releases page](https://github.com/gordtulloch/Galileo/releases). See the [Getting Started Guide](01.-Getting-Started-Guide#install-galileo) for details and the install-from-source alternative.
 
 ## Articles
 
@@ -14,9 +14,9 @@
 
 | Article | What it covers |
 |---|---|
-| [1. Getting Started Guide](1.-Getting-Started-Guide) | Installing Galileo, creating your Observatory and Pier, connecting equipment, and taking your first exposure. |
-| [2. Installing INDI](2.-Installing-INDI) | Installing an INDI server on macOS, Linux, and Raspberry Pi. |
-| [3. Installing an ASCOM Alpaca Bridge](3.-Installing-an-ASCOM-Alpaca-Bridge) | Bridging Windows ASCOM/COM drivers onto the network as Alpaca devices using ASCOM Remote. |
+| [01. Getting Started Guide](01.-Getting-Started-Guide) | Installing Galileo, creating your Observatory and Pier, connecting equipment, and taking your first exposure. |
+| [02. Installing INDI](02.-Installing-INDI) | Installing an INDI server on macOS, Linux, and Raspberry Pi. |
+| [03. Installing an ASCOM Alpaca Bridge](03.-Installing-an-ASCOM-Alpaca-Bridge) | Bridging Windows ASCOM/COM drivers onto the network as Alpaca devices using ASCOM Remote. |
 
 New here? Start with the Getting Started Guide.
 
@@ -26,12 +26,12 @@ New here? Start with the Getting Started Guide.
 
 | Article | What it covers |
 |---|---|
-| [4. Star Atlas](4.-Star-Atlas) | Live planetarium view, finding and selecting objects, horizon overlay, mount reticle. |
-| [5. Planning](5.-Planning) | What's Up Tonight rankings, the deep-sky catalog, session authoring with blocks, the multi-night schedule calendar, and per-session quality history, plus the multi-Pier Dashboard. |
-| [6. Imaging](6.-Imaging) | Live capture and preview, capture settings, histogram, live stacking, the Flats Assistant, and saving to the Library. |
-| [7. Focus](7.-Focus) | Automated autofocus, the HFR V-curve, and manual focuser control. |
-| [8. Guiding](8.-Guiding) | Connecting to PHD2, guide graph, drift and calibration plots, dithering. |
-| [9. Plate Solving](9.-Plate-Solving) | Capture-and-solve, load-and-solve, sync and slew-to-target actions, ASTAP setup. |
+| [04. Star Atlas](04.-Star-Atlas) | Live planetarium view, finding and selecting objects, horizon overlay, mount reticle. |
+| [05. Planning](05.-Planning) | What's Up Tonight rankings, the deep-sky catalog, session authoring with blocks, the multi-night schedule calendar, and per-session quality history, plus the multi-Pier Dashboard. |
+| [06. Imaging](06.-Imaging) | Live capture and preview, capture settings, histogram, live stacking, the Flats Assistant, and saving to the Library. |
+| [07. Focus](07.-Focus) | Automated autofocus, the HFR V-curve, and manual focuser control. |
+| [08. Guiding](08.-Guiding) | Connecting to PHD2, guide graph, drift and calibration plots, dithering. |
+| [09. Plate Solving](09.-Plate-Solving) | Capture-and-solve, load-and-solve, sync and slew-to-target actions, ASTAP setup. |
 | [10. Library](10.-Library) | Image catalog, sessions, mappings, duplicate detection, object merging, and cloud backup. |
 | [11. Equipment](11.-Equipment) | Camera, mount, filter wheel, focuser, rotator, optics, switches, flat panel, weather, dome and safety monitor. |
 | [12. Science — Variable Stars](12.-Science-Variable-Stars) | AAVSO variable-star planning, aperture photometry, and submitting observations. |
