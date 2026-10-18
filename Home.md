@@ -42,7 +42,7 @@ New here? Start with the Getting Started Guide.
 
 | Article | What it covers |
 |---|---|
-| [13. Plugin Developers Guide](13.-Plugin-Developers-Guide) | Registering a device backend, sequencer instruction, or UI panel; the `PluginContext` service surface; VSTarget as a worked reference implementation. |
+| [13. Plugin Developers Guide](13.-Plugin-Developers-Guide) | Registering a device backend, session block, or UI panel; the `PluginContext` service surface; VSTarget as a worked reference implementation. |
 
 ## Elsewhere in the project
 
