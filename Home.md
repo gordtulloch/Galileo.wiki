@@ -37,12 +37,13 @@ New here? Start with the Getting Started Guide.
 | [12. Science — Variable Stars](12.-Science-Variable-Stars) | AAVSO variable-star planning, aperture photometry, and submitting observations. |
 | [14. Built-in Help](14.-Built-in-Help) | The **?** button, F1, point-and-click help and hover text — detailed help for every control, offline, plus how to ask the community and report a problem. |
 | [15. Options](15.-Options) | The settings pages: horizon, planning, imaging, focus and solver defaults, Library, plugins. |
+| [16. AllSkyCam](16.-AllSkyCam) | The AllSkyCam plugin: the latest image and an animation from an indi-allsky all-sky camera, with an optional docked pane. |
 
 ### Developer Guide
 
 | Article | What it covers |
 |---|---|
-| [13. Plugin Developers Guide](13.-Plugin-Developers-Guide) | Registering a device backend, session block, or UI panel; the `PluginContext` service surface; VSTarget as a worked reference implementation. |
+| [13. Plugin Developers Guide](13.-Plugin-Developers-Guide) | Registering a device backend, session block, or UI panel (Science, Equipment, or a top-level section) and a dockable pane; the `PluginContext` surface (settings, site location); the first-party plugins as worked examples. |
 
 ## Elsewhere in the project
 
