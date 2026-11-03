@@ -38,6 +38,7 @@ New here? Start with the Getting Started Guide.
 | [14. Built-in Help](14.-Built-in-Help) | The **?** button, F1, point-and-click help and hover text — detailed help for every control, offline, plus how to ask the community and report a problem. |
 | [15. Options](15.-Options) | The settings pages: horizon, planning, imaging, focus and solver defaults, Library, plugins. |
 | [16. AllSkyCam](16.-AllSkyCam) | The AllSkyCam plugin: the latest image and an animation from an indi-allsky all-sky camera, with an optional docked pane. |
+| [17. NodeConnect](17.-NodeConnect) | The NodeConnect plugin: keep the equipment and settings of several Galileo computers in step with a Master, send images to it, undo a sync. |
 
 ### Developer Guide
 
