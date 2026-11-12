@@ -1,4 +1,4 @@
-# 13. Plugin Developers Guide
+# A. Plugin Developers Guide
 
 This guide is for developers who want to extend Galileo without modifying core application code: adding a new device backend, a new session block, or a new UI panel.
 
@@ -254,11 +254,11 @@ Two things need no grant:
 
 ## 7. Reference implementations
 
-[AllSkyCam](16.-AllSkyCam) is the best example of a self-contained UI plugin: a top-level section with its own icon, a dock pane, database-backed settings, the Observatory location, background network I/O off the UI thread, and its own in-app help. Kasa Switch and Generic Relay show the minimum (one device backend plus an Equipment panel). VSTarget, below, shows the widest surface.
+[AllSkyCam](B2.-AllSkyCam) is the best example of a self-contained UI plugin: a top-level section with its own icon, a dock pane, database-backed settings, the Observatory location, background network I/O off the UI thread, and its own in-app help. Kasa Switch and Generic Relay show the minimum (one device backend plus an Equipment panel). VSTarget, below, shows the widest surface.
 
 ### VSTarget
 
-The [VSTarget plugin](12.-Science-Variable-Stars) (`galileo/plugins/vstarget/`) is the concrete, working demonstration of this entire framework — read its code alongside this guide if an example would help:
+The [VSTarget plugin](B1.-Science-Variable-Stars) (`galileo/plugins/vstarget/`) is the concrete, working demonstration of this entire framework — read its code alongside this guide if an example would help:
 
 | What it demonstrates | Where |
 |---|---|
@@ -289,6 +289,6 @@ VSTarget's own requirements/design/traceability live in their own parallel docum
 
 ## Elsewhere
 
-- [12. Science — Variable Stars](12.-Science-Variable-Stars) — the user-facing guide to VSTarget, the plugin this guide uses as its reference implementation.
+- [Appendix B1. Science — Variable Stars](B1.-Science-Variable-Stars) — the user-facing guide to VSTarget, the plugin this guide uses as its reference implementation.
 - [Design documents](https://github.com/gordtulloch/Galileo/tree/main/docs) — `docs/SDD.md` §4.20 (`galileo.plugins`) and §6.3 (Plugin API Surface) are the authoritative architecture reference this guide summarizes.
 - [VSTarget plugin documents](https://github.com/gordtulloch/Galileo/tree/main/docs/plugins/vstarget) — the parallel PSD/SRS/SDD/RTM chain for the reference plugin.

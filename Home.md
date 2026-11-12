@@ -6,7 +6,7 @@
 
 > Galileo is **pre-alpha**. It runs today, but some screens are still placeholders. The [README](https://github.com/gordtulloch/Galileo#status) lists what is built.
 
-**Installing:** download the installer for your system (Windows `.exe`, macOS `.dmg`, Linux/Raspberry Pi `.AppImage`) from the [Releases page](https://github.com/gordtulloch/Galileo/releases). See the [Getting Started Guide](01.-Getting-Started-Guide#install-galileo) for details and the install-from-source alternative.
+**Installing:** download the installer for your system (Windows `.exe`, macOS `.dmg`, Linux/Raspberry Pi `.AppImage`) from the [Releases page](https://github.com/gordtulloch/Galileo/releases). See [01. Installation](01.-Installation#install-galileo) for details and the install-from-source alternative.
 
 ## Articles
 
@@ -14,11 +14,11 @@
 
 | Article | What it covers |
 |---|---|
-| [01. Getting Started Guide](01.-Getting-Started-Guide) | Installing Galileo, creating your Observatory and Pier, connecting equipment, and taking your first exposure. |
-| [02. Installing INDI](02.-Installing-INDI) | Installing an INDI server on macOS, Linux, and Raspberry Pi. |
-| [03. Installing an ASCOM Alpaca Bridge](03.-Installing-an-ASCOM-Alpaca-Bridge) | Bridging Windows ASCOM/COM drivers onto the network as Alpaca devices using ASCOM Remote. |
+| [01. Installation](01.-Installation) | What you need, installing and starting Galileo, installing an INDI server on macOS, Linux and Raspberry Pi, and bridging Windows ASCOM/COM drivers onto the network as Alpaca devices using ASCOM Remote. |
+| [02. Getting Started](02.-Getting-Started) | A tour of the window, creating your Observatory and Pier, connecting equipment, and taking your first exposure. |
+| [03. Setting up Equipment](03.-Setting-up-Equipment) | Camera, mount, filter wheel, focuser, rotator, optics, switches, flat panel, weather, dome and safety monitor. |
 
-New here? Start with the Getting Started Guide.
+New here? Start with Installation, then Getting Started.
 
 > **Help is built in.** This wiki is the overview; Galileo itself explains every control. Click the **?** beside a screen's title, press **F1**, or hover any control. See [Built-in Help](14.-Built-in-Help).
 
@@ -26,25 +26,26 @@ New here? Start with the Getting Started Guide.
 
 | Article | What it covers |
 |---|---|
-| [04. Star Atlas](04.-Star-Atlas) | Live planetarium view, finding and selecting objects, horizon overlay, mount reticle. |
-| [05. Planning](05.-Planning) | What's Up Tonight rankings, the deep-sky catalog, session authoring with blocks, the multi-night schedule calendar, and per-session quality history, plus the multi-Pier Dashboard. |
+| [None](04.-Using-the-Star-Atlas) | Live planetarium view, finding and selecting objects, horizon overlay and its settings, mount reticle. |
+| [05. Planning Functions](05.-Planning-Functions) | What's Up Tonight rankings, the deep-sky catalog, session authoring with blocks, the multi-night schedule calendar, and per-session quality history, plus the multi-Pier Dashboard. |
 | [06. Imaging](06.-Imaging) | Live capture and preview, capture settings, histogram, live stacking, the Flats Assistant, and saving to the Library. |
-| [07. Focus](07.-Focus) | Automated autofocus, the HFR V-curve, and manual focuser control. |
-| [08. Guiding](08.-Guiding) | Connecting to PHD2, guide graph, drift and calibration plots, dithering. |
-| [09. Plate Solving](09.-Plate-Solving) | Capture-and-solve, load-and-solve, sync and slew-to-target actions, ASTAP setup. |
-| [10. Library](10.-Library) | Image catalog, sessions, mappings, duplicate detection, object merging, and cloud backup. |
-| [11. Equipment](11.-Equipment) | Camera, mount, filter wheel, focuser, rotator, optics, switches, flat panel, weather, dome and safety monitor. |
-| [12. Science — Variable Stars](12.-Science-Variable-Stars) | AAVSO variable-star planning, aperture photometry, and submitting observations. |
+| [None](07.-Using-the-Focus-Screen) | Automated autofocus, the HFR V-curve, manual focuser control, and the autofocus defaults. |
+| [08. Guiding with PHD2](08.-Guiding-with-PHD2) | Connecting to PHD2, guide graph, drift and calibration plots, dithering. |
+| [None](09.-Using-Plate-Solving) | Capture-and-solve, load-and-solve, sync and slew-to-target actions, ASTAP setup and solver settings. |
+| [None](10.-The-Galileo-Image-Library) | Library folders and settings, image catalog, sessions, mappings, duplicate detection, object merging, and cloud backup. |
 | [14. Built-in Help](14.-Built-in-Help) | The **?** button, F1, point-and-click help and hover text — detailed help for every control, offline, plus how to ask the community and report a problem. |
-| [15. Options](15.-Options) | The settings pages: horizon, planning, imaging, focus and solver defaults, Library, plugins. |
-| [16. AllSkyCam](16.-AllSkyCam) | The AllSkyCam plugin: the latest image and an animation from an indi-allsky all-sky camera, with an optional docked pane. |
-| [17. NodeConnect](17.-NodeConnect) | The NodeConnect plugin: keep the equipment and settings of several Galileo computers in step with a Master, send images to it, undo a sync. |
+| [None](17.-Using-NodeConnect) | The NodeConnect plugin: keep the equipment and settings of several Galileo computers in step with a Master, send images to it, undo a sync; Connect Link and notifications. |
+| [None](18.-Using-WebConnect) | The WebConnect plugin (early build): watch and operate the observatory from any web browser, approved on the Master; outreach events. |
+| [19. Using MobileConnect for iOS and Android](19.-Using-MobileConnect-for-IOS-and-Android) | The MobileConnect apps (in design): operate the observatory from a tablet or phone; pairing, roles and outreach. |
 
-### Developer Guide
+### Appendices
 
 | Article | What it covers |
 |---|---|
-| [13. Plugin Developers Guide](13.-Plugin-Developers-Guide) | Registering a device backend, session block, or UI panel (Science, Equipment, or a top-level section) and a dockable pane; the `PluginContext` surface (settings, site location); the first-party plugins as worked examples. |
+| [Appendix A. Plugin Developers Guide](A.-Plugin-Developers-Guide) | Registering a device backend, session block, or UI panel (Science, Equipment, or a top-level section) and a dockable pane; the `PluginContext` surface (settings, site location); the first-party plugins as worked examples. |
+| [Appendix B. Plugins Documentation](B.-Plugins-Documentation) | Installing and managing plugins, and the documentation for the VSTarget and AllSkyCam plugins. |
+| [Appendix B1. Science — Variable Stars](B1.-Science-Variable-Stars) | AAVSO variable-star planning, aperture photometry, and submitting observations. |
+| [Appendix B2. AllSkyCam](B2.-AllSkyCam) | The AllSkyCam plugin: the latest image and an animation from an indi-allsky all-sky camera, with an optional docked pane. |
 
 ## Elsewhere in the project
 
