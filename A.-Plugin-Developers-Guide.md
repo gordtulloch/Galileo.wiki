@@ -250,7 +250,7 @@ Two things need no grant:
 - **`ctx.settings()`** — your plugin's configuration, stored in Galileo's database under the namespace `plugin.<your plugin's name>` (`get`, `set`, `update`, `all`). Use this, not `QSettings` or a config file of your own; Galileo keeps all configuration in its database. Reads fall back to your default and writes never raise if the database is unavailable.
 - **`ctx.site_location()`** — the selected Observatory's location as an `ObservingLocation` (latitude, longitude, elevation, timezone), or `None` if none is selected or it has no coordinates. Handy with `galileo.planning.visibility.sun_altitude_deg`.
 
-`ctx.register_device_backend(...)` and `ctx.register_instruction_type(...)` (used in §3/§4 above) are also methods on `PluginContext` — they don't need a grant, since registering against a port interface is the extension-point surface itself, not a core service call.
+`ctx.register_solver_backend(backend)` adds a plate solver (a `galileo.platesolve.SolverBackend` subclass with a stable `key`, a `label`, `is_available()`, `missing_message()` and an async `solve(fits_path, hint, params)` returning a `SolveResult`); it appears in Options > Solve and on the Solve screen, and the key must not clash with a built-in solver or another plugin's — `register_solver_backend` returns `False` and logs why if it does. The `skyshot_solver` plugin is the reference. `ctx.register_device_backend(...)` and `ctx.register_instruction_type(...)` (used in §3/§4 above) are also methods on `PluginContext` — they don't need a grant, since registering against a port interface is the extension-point surface itself, not a core service call.
 
 ## 7. Reference implementations
 

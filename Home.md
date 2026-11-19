@@ -46,6 +46,7 @@ New here? Start with Installation, then Getting Started.
 | [Appendix B. Plugins Documentation](B.-Plugins-Documentation) | Installing and managing plugins, and the documentation for the VSTarget and AllSkyCam plugins. |
 | [Appendix B1. Science — Variable Stars](B1.-Science-Variable-Stars) | AAVSO variable-star planning, aperture photometry, and submitting observations. |
 | [Appendix B2. AllSkyCam](B2.-AllSkyCam) | The AllSkyCam plugin: the latest image and an animation from an indi-allsky all-sky camera, with an optional docked pane. |
+| [Appendix B3. Skyshot Solver](B3.-Skyshot-Solver) | The Skyshot plugin: an optional blind plate solver, with its star index downloaded from Options. |
 
 ## Elsewhere in the project
 
