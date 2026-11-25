@@ -11,7 +11,7 @@ Plugins add capabilities to Galileo without being part of its core: a science to
 
 ## Installing and managing plugins
 
-**Options > Plugins** is where you install, enable, disable, update and remove plugins, and browse the plugin marketplace. Installing, updating and removing take effect immediately — no restart. A plugin with a newer version in the Marketplace is tagged **Update available** on its tile (in both the Installed and Marketplace tabs); click **Update** on its Installed tile to swap the new version in while Galileo keeps running. Every control has built-in help. Plugins apply to all of Galileo, not to one Pier.
+**Options > Plugins** is where you install, enable, disable, update and remove plugins, and browse the plugin marketplace. Installing, updating and removing take effect immediately — no restart. A plugin with a newer version in the Marketplace is tagged **Update available** on its tile (in both the Installed and Marketplace tabs); click **Update** on its Installed tile to swap the new version in while Galileo keeps running. A plugin that has settings of its own shows a gear (⚙) on its Installed tile; click it to open those settings (they are no longer listed in the Options menu). Every control has built-in help. Plugins apply to all of Galileo, not to one Pier.
 
 ## In this appendix
 
@@ -19,4 +19,4 @@ Plugins add capabilities to Galileo without being part of its core: a science to
 |---|---|
 | [B1. Science — Variable Stars](B1.-Science-Variable-Stars) | The VSTarget plugin: AAVSO variable-star planning, aperture photometry, and submitting observations. |
 | [B2. AllSkyCam](B2.-AllSkyCam) | The AllSkyCam plugin: the latest image and an animation from an indi-allsky all-sky camera, with an optional docked pane. |
-| [B3. Skyshot Solver](B3.-Skyshot-Solver) | The Skyshot plugin: an optional blind plate solver, with its star index downloaded from Options. |
+| [B3. Skyshot Solver](B3.-Skyshot-Solver) | The Skyshot plugin: an optional blind plate solver, with its star index downloaded from its settings (the ⚙ on its tile in Options > Plugins). |

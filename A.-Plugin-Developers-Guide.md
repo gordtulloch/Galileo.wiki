@@ -201,13 +201,17 @@ class MyPlugin(PluginBase):
 
 A device is matched to a profile by the properties it offers, not by its name — two drivers can report the same name — so choose a signature from properties the driver always defines once connected, not ones that come and go with a mode. Dew duty is shown as 0–100 % whatever the driver's own scale (`native_max`). Properties you don't map still appear under **Other**. A disabled plugin's profiles are not offered. The WandererBox plugin is a complete example, and it has no other code.
 
+### An icon for your plugin
+
+Put an `icon.svg` or `icon.png` (square, 48 x 48 px or larger; under 1 MB) at the root of your plugin ZIP, next to `plugin.toml`. It is shown on your plugin's tile under **Options > Plugins**. Without one the tile shows a star. First-party plugins always show the Galileo icon, whatever the ZIP contains (`PLUG-210`).
+
 ### A dockable pane
 
 Set `dock_label` and implement `build_dock_widget()` to offer a pane the user can dock to, or float from, the Galileo window. It starts closed unless `dock_initially_visible()` returns `True`. Open or close it from your own code with `ctx.set_dock_visible(True/False)`; Galileo calls `on_dock_visibility_changed(visible)` when the user opens or closes it (for example with its close button), so you can remember the choice. Closing the whole application is not reported as the user closing your pane.
 
 ### A page under Options
 
-Set `options_label` and implement `build_options_page()` to get your own item after Plugins in the Options menu, the right place for your plugin's settings (`PLUG-170`). Read and write them with `ctx.settings()`. If the page fails to build, Galileo shows a placeholder. Its inline help comes from your plugin's `plugin.<name>.md` help file.
+Set `options_label` and implement `build_options_page()` to get a settings page, opened by the ⚙ button on your plugin's tile under Options > Plugins (it has no item of its own in the Options menu), the right place for your plugin's settings (`PLUG-170`). Read and write them with `ctx.settings()`. If the page fails to build, Galileo shows a placeholder. Its inline help comes from your plugin's `plugin.<name>.md` help file.
 
 ### A view on the Dashboard
 
