@@ -47,6 +47,7 @@ New here? Start with Installation, then Getting Started.
 | [Appendix B1. Science — Variable Stars](B1.-Science-Variable-Stars) | AAVSO variable-star planning, aperture photometry, and submitting observations. |
 | [Appendix B2. AllSkyCam](B2.-AllSkyCam) | The AllSkyCam plugin: the latest image and an animation from an indi-allsky all-sky camera, with an optional docked pane. |
 | [Appendix B3. Skyshot Solver](B3.-Skyshot-Solver) | The Skyshot plugin: an optional blind plate solver, with its star index downloaded from Options. |
+| [Appendix B4. INDI Server](B4.-INDI-Server) | The INDI Server plugin: install and run an INDI server on the Linux or macOS computer Galileo is on. |
 
 ## Elsewhere in the project
 

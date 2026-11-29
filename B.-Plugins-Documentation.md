@@ -20,3 +20,4 @@ Plugins add capabilities to Galileo without being part of its core: a science to
 | [B1. Science — Variable Stars](B1.-Science-Variable-Stars) | The VSTarget plugin: AAVSO variable-star planning, aperture photometry, and submitting observations. |
 | [B2. AllSkyCam](B2.-AllSkyCam) | The AllSkyCam plugin: the latest image and an animation from an indi-allsky all-sky camera, with an optional docked pane. |
 | [B3. Skyshot Solver](B3.-Skyshot-Solver) | The Skyshot plugin: an optional blind plate solver, with its star index downloaded from its settings (the ⚙ on its tile in Options > Plugins). |
+| [B4. INDI Server](B4.-INDI-Server) | The INDI Server plugin: a local INDI server on Linux and macOS, with its install package and drivers. |
