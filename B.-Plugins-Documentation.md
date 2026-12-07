@@ -21,3 +21,5 @@ Plugins add capabilities to Galileo without being part of its core: a science to
 | [B2. AllSkyCam](B2.-AllSkyCam) | The AllSkyCam plugin: the latest image and an animation from an indi-allsky all-sky camera, with an optional docked pane. |
 | [B3. Skyshot Solver](B3.-Skyshot-Solver) | The Skyshot plugin: an optional blind plate solver, with its star index downloaded from its settings (the ⚙ on its tile in Options > Plugins). |
 | [B4. INDI Server](B4.-INDI-Server) | The INDI Server plugin: a local INDI server on Linux and macOS, with its install package and drivers. |
+| [B5. Tetra3 Solver](B5.-Tetra3-Solver) | The tetra3 plugin: ESA's offline solver, with star databases built for your optics. |
+| [B6. Astrometry.net Solver](B6.-Astrometry.net-Solver) | The astrometry.net plugin: a local solve-field and the nova.astrometry.net web service. |

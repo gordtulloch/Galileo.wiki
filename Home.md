@@ -48,6 +48,8 @@ New here? Start with Installation, then Getting Started.
 | [Appendix B2. AllSkyCam](B2.-AllSkyCam) | The AllSkyCam plugin: the latest image and an animation from an indi-allsky all-sky camera, with an optional docked pane. |
 | [Appendix B3. Skyshot Solver](B3.-Skyshot-Solver) | The Skyshot plugin: an optional blind plate solver, with its star index downloaded from Options. |
 | [Appendix B4. INDI Server](B4.-INDI-Server) | The INDI Server plugin: install and run an INDI server on the Linux or macOS computer Galileo is on. |
+| [Appendix B5. Tetra3 Solver](B5.-Tetra3-Solver) | The tetra3 plugin: ESA's offline solver, with star databases built for your optics. |
+| [Appendix B6. Astrometry.net Solver](B6.-Astrometry.net-Solver) | The astrometry.net plugin: a local solve-field and the nova.astrometry.net web service. |
 
 ## Elsewhere in the project
 
