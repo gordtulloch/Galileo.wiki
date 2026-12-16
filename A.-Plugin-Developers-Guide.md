@@ -12,7 +12,7 @@ Write a plugin when you want to:
 
 - Add support for a device category's new hardware (e.g. a software-only Tier 2 safety monitor that classifies cloud cover from an all-sky camera, rather than reading one from a dedicated sensor) — see [§3](#3-registering-a-device-backend).
 - Add a new block type to the Sessions screen's block palette (e.g. a custom pause condition) — see [§4](#4-registering-a-session-block).
-- Add a whole new top-level or nested screen to the app (VSTarget's "Variable Stars" tab is the reference example) — see [§5](#5-registering-a-ui-panel).
+- Add a whole new top-level or nested screen to the app (VSTarget's "VS Targets" tab is the reference example) — see [§5](#5-registering-a-ui-panel).
 - Call back into a specific core service (submitting a Scheduler job, reading the event bus) without a hard import dependency on that core module — see [§6](#6-the-plugincontext-service-surface).
 
 Don't write a plugin for a change that belongs in core: a bug fix to an existing adapter, a change to an existing screen's layout, or anything that needs to reach into UI/adapter internals a plugin isn't given access to (see [§8](#8-constraints-and-things-plugins-cannot-do)).
@@ -267,7 +267,7 @@ The [VSTarget plugin](B1.-Science-Variable-Stars) (`galileo/plugins/vstarget/`) 
 | What it demonstrates | Where |
 |---|---|
 | Pre-loaded plugin registration, independent enable/disable (`PLUG-060`) | `galileo.plugins.PluginManager.initialize_preloaded()` loads `VSTPlugin` and `VSTAnalysisPlugin` as two separate, independently-toggleable plugins |
-| Primary-level UI panel insertion (`PLUG-070`) | `VSTPlugin.panel_level = "primary"`, `panel_label = "Variable Stars"` — a peer tab to the built-in Sky Atlas/Targets section, not nested under it |
+| Primary-level UI panel insertion (`PLUG-070`) | `VSTPlugin.panel_level = "primary"`, `panel_label = "VS Targets"` — a peer tab to the built-in Sky Atlas/Targets section, not nested under it |
 | `PluginContext` service callback (`PLUG-080`) | The planning module's AAVSO target/plan submission goes through a granted `SchedulerJobSubmitter`-style handle rather than importing `galileo.scheduler` directly |
 | A plugin reusing core domain logic without duplicating it | The analysis module calls core's existing `galileo.platesolve` (not its own bundled ASTAP integration) and reuses `galileo.planning.sky_atlas`'s visibility computation for its observable-only filter |
 | A plugin's own dependency choices coexisting with core's | `photutils` (aperture photometry) alongside core's SEP-everywhere policy — a deliberate, documented exception, not an inconsistency to "fix" |
